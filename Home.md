@@ -1,12 +1,35 @@
 ## Introduction
 
-This project is a build system for a Acorn 8-bit multiboot image for the Tang Nano 20K that includes:
+This project is a build system for a Acorn 8-bit multiboot image for the TangNano20K Dock that includes:
 * Core 0 - BeebFpga (Master)
 * Core 1 - BeebFpga (Beeb)
 * Core 2 - ElectronFpga
 * Core 3 - AtomFPGA
 
 In the [releases](/hoglet67/TangNano20KMultiboot/releases) section you will find a set of pre-built images.
+
+## Programming the multiboot image
+
+The release ZIP includes four variants of the multiboot image
+* tang20k_nodebugger_pitube/multiboot_cores_and_roms.bin
+* tang20k_nodebugger_vga/multiboot_cores_and_roms.bin
+* tang20k_debugger_pitube/multiboot_cores_and_roms.bin
+* tang20k_debugger_vga/multiboot_cores_and_roms.bin
+
+These differ in two respects:
+- whether or not they have the ICE-6502 debugger included
+- whether they allow use of the PiTube interface or VGA port, these feature being mutually exclusive on the TangNano20K Dock.
+
+You need to program one of these images into FLASH using the Gowin programmer.=
+
+Use the following programming options:
+* Access mode: External FLASH
+* Operation: exFlash C Bin Erase,Program thru GAO-Bridge
+* Device: Generic FLASH
+* Start Address: 0x000000
+* Firmware/binary file: multiboot_cores_and_roms.bin
+
+It takes about 5 minutes to program the FLASH.
 
 ## Switching cores
 
