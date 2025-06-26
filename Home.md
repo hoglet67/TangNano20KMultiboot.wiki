@@ -27,7 +27,7 @@ Config-0 and Config-1 set the default core on power up, or when btn1 is pressed:
 | on       | off      | Core 2 - ElectronFpga      |
 | off      | off      | Core 3 - AtomFPGA          |
 
-Config-0 and Config-1 set the co processor type:
+Config-2 and Config-3 set the co processor type:
 
 | Config-2 | Config-3 | Coprocessor     |
 | -------- | -------- | --------------- |
