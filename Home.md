@@ -87,3 +87,22 @@ The UPDATE button will switch between cores:
 
 Alternatively, to change cores you can change the jumpers and press S1.
 
+## Further information
+
+For more information on the TangNano20K Dock see the following:
+* the [TangNano20K Dock thread on stardot](https://stardot.org.uk/forums/viewtopic.php?t=31187)
+
+That's probably the best place to raise questions about this multiboot image.
+
+For more information on AtomFpga see the following:
+* the [AtomFpga thread on stardot](https://stardot.org.uk/forums/viewtopic.php?t=6313) (started in 2013!)
+
+For more information on ElectronFpga see the following:
+* the [ElectronFpga thread on stardot](https://stardot.org.uk/forums/viewtopic.php?t=9911)
+
+For more information on BeebFpga see the following:
+* the [BeebFpga thread on stardot](https://stardot.org.uk/forums/viewtopic.php?t=10295)
+* the [BeebFpga TangNano20K wiki page](https://github.com/hoglet67/BeebFpga/wiki/Tang-Nano-20K)
+
+
+
