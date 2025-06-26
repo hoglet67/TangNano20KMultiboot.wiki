@@ -23,9 +23,9 @@ These differ in two respects:
 You need to program one of these images into FLASH using openFPGAloader or the Gowin programmer software.
 
 Use the following options when programming with openFPGAloader:
-[code]
+```
 $ openFPGALoader -b tangnano20k -f multiboot_cores_and_roms.bin
-[/code]
+```
 
 Use the following options when programming in the Gowin programmer (GUI).
 * External FLASH
