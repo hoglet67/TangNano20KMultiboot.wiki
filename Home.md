@@ -20,7 +20,7 @@ These differ in two respects:
 - whether the ICE-6502 debugger included
 - whether they allow use of the PiTube or VGA (these being mutually exclusive on the TangNano20K Dock)
 
-You need to program one of these images into FLASH using openFPGAloader or the Gowin programmer software.
+You need to program one of these images into FLASH using [openFPGALoader](https://github.com/trabucayre/openFPGALoader) or the [Gowin programmer](https://www.gowinsemi.com/en/support/download_eda/) software.
 
 Use the following options when programming with openFPGAloader:
 ```
