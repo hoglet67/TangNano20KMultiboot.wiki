@@ -17,13 +17,13 @@ The release ZIP includes four variants of the multiboot image
 * tang20k_debugger_vga/multiboot_cores_and_roms.bin
 
 These differ in two respects:
-- whether or not they have the ICE-6502 debugger included
-- whether they allow use of the PiTube interface or VGA port, these feature being mutually exclusive on the TangNano20K Dock.
+- whether the ICE-6502 debugger included
+- whether they allow use of the PiTube or VGA (these being mutually exclusive on the TangNano20K Dock)
 
-You need to program one of these images into FLASH using the Gowin programmer.=
+You need to program one of these images into FLASH using the Gowin programmer.
 
-Use the following programming options:
-* Access mode: External FLASH
+Use the following options when programming:
+* External FLASH
 * Operation: exFlash C Bin Erase,Program thru GAO-Bridge
 * Device: Generic FLASH
 * Start Address: 0x000000
@@ -31,17 +31,11 @@ Use the following programming options:
 
 It takes about 5 minutes to program the FLASH.
 
-## Switching cores
-
-The boot button on the Tang Nano 20K is used to switch between cores:
-* a long press will switch to the next core
-* a short press will switch to the default core
-
 ## Jumpers
 
 The jumpers are used as follows:
 
-Config-0 and Config-1 set the default core on power up, or when btn1 is pressed:
+Config-0 and Config-1 set the default core on power up (or when btn1 is pressed):
 
 | Config-0 | Config-1 | Core                       |
 | -------- | -------- | -------------------------- |
@@ -72,5 +66,19 @@ Config-4 and Config-5 set the display type:
 
 Note: the Atom and Electron cores don't currently support aspect ration signalling.
 
+## Buttons
 
+There are three buttons on the Tang Nano 20K labelled S1, S2 and UPDATE
+
+The S1 button will simulate a power up reset, reloading the default core set by the jumpers
+
+The S2 button function varies by core:
+* On the Beeb and Master cores, this button acts as a config modifier for F1..F10 (as does Ctrl-Alt)
+* On the Electon and Atom cores, this button toggles between HDMI and DVI modes
+
+The UPDATE button will switch between cores:
+* a long press will switch to the next core
+* a short press will switch to the default core
+
+Alternatively, to change cores you can change the jumpers and press S1.
 
