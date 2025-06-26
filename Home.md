@@ -1,6 +1,6 @@
 ## Introduction
 
-This project is a build system for a Acorn 8-bit multiboot image for the TangNano20K Dock that includes:
+This project is a build system for an "8-bit Acorn" FPGA multiboot image for the TangNano20K Dock that includes:
 * Core 0 - BeebFpga (Master)
 * Core 1 - BeebFpga (Beeb)
 * Core 2 - ElectronFpga
