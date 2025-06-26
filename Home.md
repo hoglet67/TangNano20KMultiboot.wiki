@@ -11,10 +11,18 @@ In the [releases](/hoglet67/TangNano20KMultiboot/releases) section you will find
 ## Programming the multiboot image
 
 The release ZIP includes four variants of the multiboot image
-* tang20k_nodebugger_pitube/multiboot_cores_and_roms.bin
-* tang20k_nodebugger_vga/multiboot_cores_and_roms.bin
-* tang20k_debugger_pitube/multiboot_cores_and_roms.bin
-* tang20k_debugger_vga/multiboot_cores_and_roms.bin
+```
+$ unzip -l 20250626_30ed265a.zip 
+Archive:  20250626_30ed265a.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+  6291456  2025-06-26 16:46   tang20k_debugger_pitube/multiboot_cores_and_roms.bin
+  6291456  2025-06-26 16:46   tang20k_debugger_vga/multiboot_cores_and_roms.bin
+  6291456  2025-06-26 16:43   tang20k_nodebugger_pitube/multiboot_cores_and_roms.bin
+  6291456  2025-06-26 16:43   tang20k_nodebugger_vga/multiboot_cores_and_roms.bin
+---------                     -------
+ 25165824                     4 files
+```
 
 These differ in two respects:
 - whether the ICE-6502 debugger included
