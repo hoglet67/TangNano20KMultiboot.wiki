@@ -69,7 +69,7 @@ Config-4 and Config-5 set the display type:
 | on       | off      | HDMI - 4:3   |
 | on       | on       | DVI          |
 
-Note: the Atom and Electron cores don't currently support aspect ration signalling.
+Note: the Atom and Electron cores don't currently support HDMI aspect ratio signalling.
 
 ## Buttons
 
