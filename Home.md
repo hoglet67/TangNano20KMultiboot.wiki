@@ -20,9 +20,14 @@ These differ in two respects:
 - whether the ICE-6502 debugger included
 - whether they allow use of the PiTube or VGA (these being mutually exclusive on the TangNano20K Dock)
 
-You need to program one of these images into FLASH using the Gowin programmer.
+You need to program one of these images into FLASH using openFPGAloader or the Gowin programmer software.
 
-Use the following options when programming:
+Use the following options when programming with openFPGAloader:
+[code]
+$ openFPGALoader -b tangnano20k -f multiboot_cores_and_roms.bin
+[/code]
+
+Use the following options when programming in the Gowin programmer (GUI).
 * External FLASH
 * Operation: exFlash C Bin Erase,Program thru GAO-Bridge
 * Device: Generic FLASH
