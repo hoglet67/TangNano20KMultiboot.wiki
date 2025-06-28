@@ -1,8 +1,8 @@
 ## Introduction
 
 This project is a build system for an "8-bit Acorn" FPGA multiboot image for the TangNano20K Dock that includes:
-* Core 0 - BeebFpga (Master)
-* Core 1 - BeebFpga (Beeb)
+* Core 0 - BeebFpga (Beeb)
+* Core 1 - BeebFpga (Master)
 * Core 2 - ElectronFpga
 * Core 3 - AtomFPGA
 
@@ -52,10 +52,10 @@ Config-0 and Config-1 set the default core on power up (or when btn1 is pressed)
 
 | Config-0 | Config-1 | Core                       |
 | -------- | -------- | -------------------------- |
-| on       | on       | Core 0 - BeebFpga (master) |
-| off      | on       | Core 1 - BeebFpga (beeb)   |
-| on       | off      | Core 2 - ElectronFpga      |
-| off      | off      | Core 3 - AtomFPGA          |
+| off      | off      | Core 0 - BeebFpga (beeb)   |
+| on       | off      | Core 0 - BeebFpga (master) |
+| off      | on       | Core 2 - ElectronFpga      |
+| on       | on       | Core 3 - AtomFPGA          |
 
 Config-2 and Config-3 set the co processor type:
 
