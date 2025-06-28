@@ -1,10 +1,10 @@
 ## Introduction
 
 This project is a build system for an "8-bit Acorn" FPGA multiboot image for the TangNano20K Dock that includes:
-* Core 0 - BeebFpga (Beeb)
-* Core 1 - BeebFpga (Master)
-* Core 2 - ElectronFpga
-* Core 3 - AtomFPGA
+* Core 0 - Beeb
+* Core 1 - Master
+* Core 2 - Electron
+* Core 3 - Atom
 
 In the [releases](/hoglet67/TangNano20KMultiboot/releases) section you will find a set of pre-built images.
 
