@@ -112,5 +112,7 @@ For more information on BeebFpga see the following:
 * the [BeebFpga thread on stardot](https://stardot.org.uk/forums/viewtopic.php?t=10295)
 * the [BeebFpga TangNano20K wiki page](https://github.com/hoglet67/BeebFpga/wiki/Tang-Nano-20K)
 
+[Release Download Statistics](https://tooomm.github.io/github-release-stats/?username=hoglet67&repository=TangNano20KMultiboot)
+
 
 
