@@ -114,5 +114,23 @@ For more information on BeebFpga see the following:
 
 [Release Download Statistics](https://tooomm.github.io/github-release-stats/?username=hoglet67&repository=TangNano20KMultiboot)
 
+## SD Card Image
 
+There is a sample SD card image [here](https://github.com/hoglet67/TangNano20KMultiboot/releases/download/release_3/multi_disk_image.zip).
+
+This image includes two partitions with different file systems.
+
+The first partition (800MB) is formatted with a FAT32 file system that includes:
+* a BEEB.MMB file with two chunks
+   * a Beeb/Master chunk (accessed by *DBASE 0)
+   * a Electron chunk (accessed by *DBASE 1)
+* a copy of the latest Atom Software Archive
+
+The second partition (1GB) is formatted with an ADFS file system that includes:
+* a DOS Plus 2.1 installation
+* a Panos 1.4 installation
+
+To use this disc image it needs to be:
+* unzipped to give a multi_disk_image.img file
+* written to a 2GB SD card using a tool like the Raspberry Pi Disk Imager
 
