@@ -48,14 +48,14 @@ It takes about 5 minutes to program the FLASH.
 
 The jumpers are used as follows:
 
-Config-0 and Config-1 set the default core on power up (or when btn1 is pressed):
+Config-0 and Config-1 set the default core on power up (or when button S1 is pressed):
 
-| Config-0 | Config-1 | Core                       |
-| -------- | -------- | -------------------------- |
-| off      | off      | Core 0 - BeebFpga (beeb)   |
-| on       | off      | Core 0 - BeebFpga (master) |
-| off      | on       | Core 2 - ElectronFpga      |
-| on       | on       | Core 3 - AtomFPGA          |
+| Config-0 | Config-1 | Core              |
+| -------- | -------- | ----------------- |
+| off      | off      | Core 0 - Beeb     |
+| on       | off      | Core 1 - Master   |
+| off      | on       | Core 2 - Electron |
+| on       | on       | Core 3 - Atom     |
 
 Config-2 and Config-3 set the co processor type:
 
