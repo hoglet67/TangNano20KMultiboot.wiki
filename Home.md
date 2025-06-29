@@ -122,8 +122,8 @@ This image includes two partitions with different file systems.
 
 The first partition (800MB) is formatted with a FAT32 file system that includes:
 * a BEEB.MMB file with two chunks
-   * a Beeb/Master chunk (accessed by *DBASE 0)
-   * a Electron chunk (accessed by *DBASE 1)
+   * a Beeb/Master games archive (accessed with *DBASE 0)
+   * a Electron games archive (accessed by *DBASE 1) 
 * a copy of the latest Atom Software Archive
 
 The second partition (1GB) is formatted with an ADFS file system that includes:
