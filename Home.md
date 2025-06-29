@@ -132,5 +132,5 @@ The second partition (1GB) is formatted with an ADFS file system that includes:
 
 To use this disc image it needs to be:
 * unzipped to give a multi_disk_image.img file
-* written to a 2GB SD card using a tool like the Raspberry Pi Disk Imager
+* written to a 2GB (or larger) SD card using a tool like the [Raspberry Pi Imager](https://www.raspberrypi.com/software)
 
