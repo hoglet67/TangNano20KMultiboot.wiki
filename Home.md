@@ -95,25 +95,6 @@ The UPDATE button will switch between cores:
 
 Alternatively, to change cores you can change the jumpers and press S1.
 
-## Further information
-
-For more information on the TangNano20K Dock see the following:
-* the [TangNano20K Dock thread on stardot](https://stardot.org.uk/forums/viewtopic.php?t=31187)
-
-That's probably the best place to raise questions about this multiboot image.
-
-For more information on AtomFpga see the following:
-* the [AtomFpga thread on stardot](https://stardot.org.uk/forums/viewtopic.php?t=6313) (started in 2013!)
-
-For more information on ElectronFpga see the following:
-* the [ElectronFpga thread on stardot](https://stardot.org.uk/forums/viewtopic.php?t=9911)
-
-For more information on BeebFpga see the following:
-* the [BeebFpga thread on stardot](https://stardot.org.uk/forums/viewtopic.php?t=10295)
-* the [BeebFpga TangNano20K wiki page](https://github.com/hoglet67/BeebFpga/wiki/Tang-Nano-20K)
-
-[Release Download Statistics](https://tooomm.github.io/github-release-stats/?username=hoglet67&repository=TangNano20KMultiboot)
-
 ## SD Card Image
 
 There is a sample SD card image [here](https://github.com/hoglet67/TangNano20KMultiboot/releases/download/release_3/multi_disk_image.zip).
@@ -133,4 +114,23 @@ The second partition (1GB) is formatted with an ADFS file system that includes:
 To use this disc image it needs to be:
 * unzipped to give a multi_disk_image.img file
 * written to a 2GB (or larger) SD card using a tool like the [Raspberry Pi Imager](https://www.raspberrypi.com/software)
+
+## Further information
+
+For more information on the TangNano20K Dock see the following:
+* the [TangNano20K Dock thread on stardot](https://stardot.org.uk/forums/viewtopic.php?t=31187)
+
+That's probably the best place to raise questions about this multiboot image.
+
+For more information on AtomFpga see the following:
+* the [AtomFpga thread on stardot](https://stardot.org.uk/forums/viewtopic.php?t=6313) (started in 2013!)
+
+For more information on ElectronFpga see the following:
+* the [ElectronFpga thread on stardot](https://stardot.org.uk/forums/viewtopic.php?t=9911)
+
+For more information on BeebFpga see the following:
+* the [BeebFpga thread on stardot](https://stardot.org.uk/forums/viewtopic.php?t=10295)
+* the [BeebFpga TangNano20K wiki page](https://github.com/hoglet67/BeebFpga/wiki/Tang-Nano-20K)
+
+[Release Download Statistics](https://tooomm.github.io/github-release-stats/?username=hoglet67&repository=TangNano20KMultiboot)
 
