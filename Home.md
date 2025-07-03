@@ -101,7 +101,7 @@ Alternatively, to change cores you can change the jumpers and press S1.
 
 ## Tang Nano 20K Firmware Dependencies
 
-There are several versions of the Tang Nano 20K BL616 firmware with differences that affect the operation of the UPDATE button use to switch cores:
+There are several versions of the Tang Nano 20K BL616 firmware with differences that affect the operation of the UPDATE button used to switch cores:
 - the old (20230306) firmware adds a pullup of ~30K
 - the new (20241223) firmware adds a pulldown of ~30K
 - there are [newer versions](https://wiki.sipeed.com/hardware/en/tang/common-doc/update_debugger.html) that we have not tested
@@ -113,7 +113,7 @@ Without this, the system will only boot to Core 0 (the Beeb).
 
 To identify the BL616 firmware version:
 
-* On linux: the firmware version is appears as the SerialNumber
+* On linux: the firmware version appears as the SerialNumber in the below output:
 [code]
 $ dmesg | grep -2 FRIEND
 [    3.170027] usb 3-3.4: New USB device found, idVendor=0403, idProduct=6010, bcdDevice= 5.00
@@ -122,7 +122,7 @@ $ dmesg | grep -2 FRIEND
 [    3.170030] usb 3-3.4: Manufacturer: SIPEED
 [    3.170030] usb 3-3.4: SerialNumber: 2023030621
 [/code]
-* On windows: in the DeviceManager find the USB Serial device, and look at the parent property in the detail tab:
+* On windows: in DeviceManager find the USB Serial device and look at the parent property in the detail tab:
 ![image](https://github.com/user-attachments/assets/0d90314d-0c7e-4e58-938d-64393cada52f)
 
 ## SD Card Image
