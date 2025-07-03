@@ -1,12 +1,16 @@
 ## Introduction
 
-This project is a build system for an "8-bit Acorn" FPGA multiboot image for the TangNano20K Dock that includes:
+This project is a build system for an "8-bit Acorn" FPGA multiboot image for the [TangNano20K Dock](https://github.com/hoglet67/TangNano20KDock) that includes:
 * Core 0 - Beeb
 * Core 1 - Master
 * Core 2 - Electron
 * Core 3 - Atom
 
 In the [releases](/hoglet67/TangNano20KMultiboot/releases) section you will find a set of pre-built images.
+
+## Configuring the clocks
+
+Please follow the instructions on the [BeebFPGA](https://github.com/hoglet67/BeebFpga/wiki/Tang-Nano-20K#programming-the-ms5351-clock-generator) wiki to configure the MS5351 clock generator on the Tang Nano 20K.
 
 ## Programming the multiboot image
 
@@ -94,6 +98,32 @@ The UPDATE button will switch between cores:
 * a short press will switch to the default core
 
 Alternatively, to change cores you can change the jumpers and press S1.
+
+## Tang Nano 20K Firmware Dependencies
+
+There are several versions of the Tang Nano 20K BL616 firmware with differences that affect the operation of the UPDATE button use to switch cores:
+- the old (20230306) firmware adds a pullup of ~30K
+- the new (20241223) firmware adds a pulldown of ~30K
+- there are [newer versions](https://wiki.sipeed.com/hardware/en/tang/common-doc/update_debugger.html) that we have not tested
+
+If you have have the 20230306 firmware it's necessary to add a 15K pulldown directly across jumper J5 (KeyConfig) to counter the effect of the pull up enabled by that firmware version:
+![image](https://github.com/user-attachments/assets/19999d27-0358-4520-bd55-167fef752acc)
+
+Without this, the system will only boot to Core 0 (the Beeb).
+
+To identify the BL616 firmware version:
+
+* On linux: the firmware version is appears as the SerialNumber
+[code]
+$ dmesg | grep -2 FRIEND
+[    3.170027] usb 3-3.4: New USB device found, idVendor=0403, idProduct=6010, bcdDevice= 5.00
+[    3.170029] usb 3-3.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[    3.170029] usb 3-3.4: Product: 20K's FRIEND
+[    3.170030] usb 3-3.4: Manufacturer: SIPEED
+[    3.170030] usb 3-3.4: SerialNumber: 2023030621
+[/code]
+* On windows: in the DeviceManager find the USB Serial device, and look at the parent property in the detail tab:
+![image](https://github.com/user-attachments/assets/0d90314d-0c7e-4e58-938d-64393cada52f)
 
 ## SD Card Image
 
