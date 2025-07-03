@@ -99,9 +99,9 @@ The UPDATE button will switch between cores:
 
 Alternatively, to change cores you can change the jumpers and press S1.
 
-## Tang Nano 20K Firmware Dependencies
+## BL616 firmware dependencies
 
-There are several versions of the Tang Nano 20K BL616 firmware with differences that affect the operation of the UPDATE button used to switch cores:
+There are several versions of the Tang Nano 20K BL616 microcontroller firmware with differences that affect the operation of the UPDATE button used to switch cores:
 - the old (20230306) firmware adds a pullup of ~30K
 - the new (20241223) firmware adds a pulldown of ~30K
 - there are [newer versions](https://wiki.sipeed.com/hardware/en/tang/common-doc/update_debugger.html) that we have not tested
