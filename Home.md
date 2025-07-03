@@ -114,14 +114,14 @@ Without this, the system will only boot to Core 0 (the Beeb).
 To identify the BL616 firmware version:
 
 * On linux: the firmware version appears as the SerialNumber in the below output:
-[code]
+```
 $ dmesg | grep -2 FRIEND
 [    3.170027] usb 3-3.4: New USB device found, idVendor=0403, idProduct=6010, bcdDevice= 5.00
 [    3.170029] usb 3-3.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
 [    3.170029] usb 3-3.4: Product: 20K's FRIEND
 [    3.170030] usb 3-3.4: Manufacturer: SIPEED
 [    3.170030] usb 3-3.4: SerialNumber: 2023030621
-[/code]
+```
 * On windows: in DeviceManager find the USB Serial device and look at the parent property in the detail tab:
 ![image](https://github.com/user-attachments/assets/0d90314d-0c7e-4e58-938d-64393cada52f)
 
