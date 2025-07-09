@@ -102,9 +102,9 @@ Alternatively, to change cores you can change the jumpers and press S1.
 ## BL616 firmware dependencies
 
 There are several versions of the Tang Nano 20K BL616 microcontroller firmware with differences that affect the operation of the UPDATE button used to switch cores:
-- the old (20230306) firmware adds a pullup of ~30K
-- the new (20241223) firmware adds a pulldown of ~30K
-- there are [newer versions](https://wiki.sipeed.com/hardware/en/tang/common-doc/update_debugger.html) that we have not tested
+- the old (20230306) firmware enables a pullup of ~30K
+- the new (20241223 and 20250303) firmware enables a pulldown of ~30K
+- there are [other versions](https://wiki.sipeed.com/hardware/en/tang/common-doc/update_debugger.html) that we have not tested
 
 If you have have the 20230306 firmware it's necessary to add a 15K pulldown directly across jumper J5 (KeyConfig) to counter the effect of the pull up enabled by that firmware version:
 ![image](https://github.com/user-attachments/assets/19999d27-0358-4520-bd55-167fef752acc)
