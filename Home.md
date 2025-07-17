@@ -72,16 +72,20 @@ Config-2 and Config-3 set the co processor type:
 
 Internal vs External is currently only supported on the BeebFpga cores.
 
-Config-4 and Config-5 set the display type:
+Config-4 sets the display type:
 
-| Config-4 | Config-5 | Display type |
-| -------- | -------- | ------------ |
-| off      | off      | HDMI - auto  |
-| off      | on       | HDMI - 16:9  |
-| on       | off      | HDMI - 4:3   |
-| on       | on       | DVI          |
+| Config-4 | Display type |
+| -------- | ------------ |
+| off      | HDMI         |
+| on       | DVI          |
 
-Note: the Atom and Electron cores don't currently support HDMI aspect ratio signalling.
+Config-5 controls what the USB UART is attached to on the Debugger builds:
+
+| Config-5 | USB UART     |
+| -------- | ------------ |
+| off      | Debugger     |
+| on       | Serial       |
+
 
 ## Buttons
 
