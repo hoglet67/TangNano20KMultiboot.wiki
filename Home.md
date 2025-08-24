@@ -61,23 +61,37 @@ Config-0 and Config-1 set the default core on power up (or when button S1 is pre
 | off      | on       | 2    | Electron |
 | on       | on       | 3    | Atom     |
 
-Config-2 and Config-3 set the co processor type:
+Config-2 controls the co processor type:
 
-| Config-2 | Config-3 | Coprocessor     |
-| -------- | -------- | --------------- |
-| off      | off      | Disabled        |
-| off      | on       | Disabled        |
-| on       | off      | Internal 6502   |
-| on       | on       | External PiTube |
+| Config-2 | Coprocessor     |
+| -------- | --------------- |
+| off      | Disabled        |
+| on       | Enabled         |
 
-Internal vs External is currently only supported on the BeebFpga cores.
+On the PiTube builds, Config-3 selects between the internal and external co processors:
 
-Config-4 sets the display type:
+| Config-3 | Coprocessor      |
+| -------- | ---------------- |
+| off      | Internal 6502    |
+| on       | External PiTube  |
 
-| Config-4 | Display type |
-| -------- | ------------ |
-| off      | HDMI         |
-| on       | DVI          |
+This is currently only implemented on the Beeb/Master cores.
+
+On the VGA builds, Config-3 sets the DSub video format:
+
+| Config-3 | DSub Video Format |
+| -------- | ----------------- |
+| off      | VGA (720x576p50)  |
+| on       | sRGB (576i)       |
+
+This is currently only implemented on the Electron cores.
+
+Config-4 sets the HDMI video format:
+
+| Config-4 | HDMI Video Format |
+| -------- | ----------------- |
+| off      | HDMI              |
+| on       | DVI               |
 
 Config-5 controls what the USB UART is attached to on the Debugger builds:
 
