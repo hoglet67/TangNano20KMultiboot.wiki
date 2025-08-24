@@ -131,7 +131,7 @@ $ dmesg | grep -2 FRIEND
 
 ## SD Card Image
 
-There is a sample SD card image [here](https://github.com/hoglet67/TangNano20KMultiboot/releases/download/release_5/multi_disk_image.zip).
+There is a sample SD card image [here](https://github.com/hoglet67/TangNano20KMultiboot/releases/download/release_7/multi_disk_image.zip).
 
 This image includes two partitions with different file systems.
 
