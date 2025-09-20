@@ -84,7 +84,7 @@ On the VGA builds, Config-3 sets the DSub video format:
 | off      | VGA (720x576p50)  |
 | on       | sRGB (576i)       |
 
-This is currently only implemented on the Electron cores.
+This is currently only implemented on the Beeb, Master and Electron cores.
 
 Config-4 sets the HDMI video format:
 
