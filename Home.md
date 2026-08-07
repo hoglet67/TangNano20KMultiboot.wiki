@@ -100,6 +100,17 @@ Config-5 controls what the USB UART is attached to on the Debugger builds:
 | off      | Debugger     |
 | on       | Serial       |
 
+On PCB v1.01 and v1.02 there are two additional Config Jumpers:
+
+| Config-6 | Joystick 1   |
+| -------- | ------------ |
+| off      | Analog       |
+| on       | Switched     |
+
+| Config-7 | Joystick 2   |
+| -------- | ------------ |
+| off      | Analog       |
+| on       | Switched     |
 
 ## Buttons
 
